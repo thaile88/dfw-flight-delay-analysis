@@ -89,9 +89,6 @@ See the [dashboard files](dashboard/) for the Power BI project and PDF export.
 
 ## Repository Structure
 
-
-## Repository Structure
-
 ```text
 dfw-flight-delay-analysis/
 ├── notebooks/
