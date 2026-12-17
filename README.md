@@ -89,14 +89,25 @@ See the [dashboard files](dashboard/) for the Power BI project and PDF export.
 
 ## Repository Structure
 
-<box border radius="lg" padding={3} gap={2}>
-  <row justify="end">
-    <button size="sm" variant="outline" color="secondary" onClick={()=>GenUI.copy("## Repository Structure\n\n```text\ndfw-flight-delay-analysis/\n├── notebooks/\n├── dashboard/\n├── reports/\n├── images/\n├── README.md\n├── requirements.txt\n└── .gitignore\n```")}>
-      <icon name="copy" size="xs"/> Copy
-    </button>
-  </row>
-  <text preserveWhitespace size="sm">{'## Repository Structure\n\n```text\ndfw-flight-delay-analysis/\n├── notebooks/\n├── dashboard/\n├── reports/\n├── images/\n├── README.md\n├── requirements.txt\n└── .gitignore\n```'}</text>
-</box>
+
+## Repository Structure
+
+```text
+dfw-flight-delay-analysis/
+├── notebooks/
+│   ├── 01_data_inspection.ipynb
+│   ├── 02_data_preprocessing.ipynb
+│   ├── 03_data_integration.ipynb
+│   ├── 04_exploratory_data_analysis.ipynb
+│   ├── 05_statistical_analysis.ipynb
+│   └── 06_powerbi_data_preparation.ipynb
+├── dashboard/
+├── reports/
+├── images/
+├── README.md
+├── requirements.txt
+└── .gitignore
+```
 
 ## Running the Notebooks in Google Colab
 
