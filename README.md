@@ -74,6 +74,20 @@ See the [dashboard files](dashboard/) for the Power BI project and PDF export.
 <!-- Optional: add a dashboard screenshot after uploading images/dashboard_overview.png -->
 <!-- ![DFW flight delay dashboard overview](images/dashboard_overview.png) -->
 
+## Power BI Dashboard
+
+### Departure Performance Overview
+![Departure Performance Overview](images/dashboard_overview.png)
+
+### Temporal Delay Patterns
+![Temporal Delay Patterns](images/temporal_patterns.png)
+
+### Airlines & Routes Performance
+![Airlines and Routes Performance](images/airlines_routes.png)
+
+### Weather Impact Analysis
+![Weather Impact Analysis](images/weather_analysis.png)
+
 ## Repository Structure
 
 ```text
